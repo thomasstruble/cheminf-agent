@@ -1,0 +1,3 @@
+"""
+Chemistry decomposition agent package.
+"""
