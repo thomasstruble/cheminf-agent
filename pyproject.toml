@@ -1,0 +1,41 @@
+[project]
+name = "cix-agent"
+version = "0.1.0"
+description = "Cheminformatics agent backend"
+readme = "README.md"
+requires-python = ">=3.11,<4.0"
+dependencies = [
+    "streamlit",
+    "fastapi",
+    "langgraph",
+    "langsmith",
+    "langchain",
+    "langchain-core",
+    "langchain-community",
+    "langchain-openai",
+    "langchain-google-genai",
+    "langchain-google-vertexai",
+    "pydantic",
+    "pydantic-settings",
+    "python-dotenv",
+    "uvicorn",
+    "rdkit",
+    "pandas",
+    "polars",
+    "matplotlib",
+    "seaborn",
+    "scipy",
+    "wcwidth",
+    "tabulate",
+    "langchain-ollama",
+    "plotly",
+]
+
+[tool.setuptools]
+packages = ["cix_agent"]
+
+[dependency-groups]
+dev = [
+    "pytest>=8.3.5",
+    "langgraph-cli[inmem]>=0.1.71",
+]
